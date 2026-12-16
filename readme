@@ -1,0 +1,30 @@
+# 📚 Kütüphane Kitap Sistemi
+
+Temel JavaScript döngüleri, dizi (array) metodları ve DOM manipülasyonu pratiği amacıyla geliştirilmiş mini web projesi.
+
+## 🎯 Proje Amacı ve Kazanımlar
+
+Bu uygulama aşağıdaki JavaScript kavramlarının pratik kullanımını gösterir:
+
+- **Döngüler:** `for` döngüsü ve `continue` kontrol deyimi
+- **Array Metodları:** `forEach()`, `filter()`, `map()`, `find()`
+- **String Metodları:** `startsWith()`, `toUpperCase()`, `includes()`, `join()`
+- **DOM Manipülasyonu:** `getElementById()`, `createElement()`, `appendChild()`, `textContent`
+
+## ⚙️ Özellikler
+
+Uygulama, sabit bir kitap listesi (`["JS 101", "Python Başlangıç", "React Rehberi", "Node.js", "HTML & CSS"]`) üzerinde şu işlemleri gerçekleştirir:
+
+1. **Listeleme (`forEach`):** Tüm kitapları dinamik olarak HTML listesi (`<ul>`) içerisine ekler.
+2. **Filtreleme (`filter`):** İsmi `"JS"` ile başlayan kitapları ayıklar.
+3. **Dönüştürme (`map`):** Tüm kitap isimlerini büyük harfe çevirir.
+4. **Sayma (`for`):** Dizideki toplam kitap sayısını hesaplar.
+5. **Koşullu Atlama (`continue`):** Uzunluğu 4 karakterden kısa olan kitap isimlerini atlayarak kalanları listeler.
+6. **Arama (`find`):** İçerisinde `"Python"` kelimesi geçen ilk kitabı bulur.
+
+## 📁 Proje Yapısı
+
+```text
+├── index.html   # Sayfa iskeleti ve sonuçların gösterildiği HTML etiketleri
+├── kod.js       # Dizi işlemleri ve DOM manipülasyonunu yöneten JavaScript kodu
+└── README.md    # Proje dokümantasyonu
